@@ -2,7 +2,7 @@
 
 <img src="./assets/banner.svg" width="100%" alt="Fatima Abdali, full-stack developer"/>
 
-<img src="./assets/spider-swing.svg" width="100%" alt="A red and blue spider swinging on its web"/>
+<img src="./assets/spider-swing-dark.svg" width="100%" alt="A red and blue spider swinging on its web"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=E11D2E&center=true&vCenter=true&width=680&lines=With+great+code+comes+great+responsibility+%F0%9F%95%B8%EF%B8%8F;Building+Odoo+modules+that+just+work;Shipping+React%2C+Next.js+%26+Angular+apps;.NET+APIs+by+day%2C+AI+agents+by+night;Teaching+AI+agents+new+tricks+with+MCP" alt="Typing intro"/></a>
 
