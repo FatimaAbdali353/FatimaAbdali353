@@ -64,23 +64,16 @@ const fatima = {
 
 <div align="center">
 
-<a href="https://github.com/FatimaAbdali353/Portfolio"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=FatimaAbdali353&repo=Portfolio&hide_border=true&bg_color=0b1026&title_color=e11d2e&icon_color=1f6feb&text_color=e8eefc&description_lines_count=3" alt="Portfolio"/></a>
-<a href="https://github.com/FatimaAbdali353/odoo-custom-modules"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=FatimaAbdali353&repo=odoo-custom-modules&hide_border=true&bg_color=0b1026&title_color=e11d2e&icon_color=1f6feb&text_color=e8eefc&description_lines_count=3" alt="odoo-custom-modules"/></a>
-<a href="https://github.com/FatimaAbdali353/KeyFix"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=FatimaAbdali353&repo=KeyFix&hide_border=true&bg_color=0b1026&title_color=e11d2e&icon_color=1f6feb&text_color=e8eefc&description_lines_count=3" alt="KeyFix"/></a>
-<a href="https://github.com/FatimaAbdali353/YellaEvent"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=FatimaAbdali353&repo=YellaEvent&hide_border=true&bg_color=0b1026&title_color=e11d2e&icon_color=1f6feb&text_color=e8eefc&description_lines_count=3" alt="YellaEvent"/></a>
+<a href="https://github.com/FatimaAbdali353/Portfolio"><img width="49%" src="./assets/card-portfolio.svg" alt="Portfolio"/></a>
+<a href="https://github.com/FatimaAbdali353/odoo-custom-modules"><img width="49%" src="./assets/card-odoo.svg" alt="odoo-custom-modules"/></a>
+<a href="https://github.com/FatimaAbdali353/KeyFix"><img width="49%" src="./assets/card-keyfix.svg" alt="KeyFix"/></a>
+<a href="https://github.com/FatimaAbdali353/YellaEvent"><img width="49%" src="./assets/card-yellaevent.svg" alt="YellaEvent"/></a>
 <img width="49%" src="./assets/card-smarthire.svg" alt="SmartHireAcademia, private team project"/>
 <img width="49%" src="./assets/card-techrental.svg" alt="TechRental, private team project"/>
 
-</div>
+<sub>Click a card to open the repo. 🔒 Team projects are private.</sub>
 
-| Project | What it is | Built with |
-|---|---|---|
-| 🌐 **[Portfolio](https://github.com/FatimaAbdali353/Portfolio)** | Bilingual (EN/AR) portfolio, admin dashboard, REST API and AI assistant (MCP) server | TypeScript · React · Hono · Supabase |
-| 🧩 **[odoo-custom-modules](https://github.com/FatimaAbdali353/odoo-custom-modules)** | Odoo apps for purchase requests, approvals, finance review, HR leave and budgets | Python · Odoo · XML |
-| 🎮 **[KeyFix](https://github.com/FatimaAbdali353/KeyFix)** | Puzzle-platformer: a tiny repair robot fixes a broken keyboard | C# · Unity |
-| 🎟️ **[YellaEvent](https://github.com/FatimaAbdali353/YellaEvent)** | iOS app for discovering, booking and organizing events | Swift · Firebase |
-| 🎓 **SmartHireAcademia** 🔒 | Recruiting platform for academic institutions | Angular · .NET 9 · Azure OpenAI |
-| 💻 **TechRental** 🔒 | Equipment rental system, web and desktop | ASP.NET Core MVC · WinForms |
+</div>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
