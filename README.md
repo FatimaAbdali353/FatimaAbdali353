@@ -145,7 +145,7 @@ const fatima = {
 
 <div align="center">
 
-<img src="https://github-readme-quotes-bay.vercel.app/quote?theme=dark&animation=grow_out_in&layout=churchill&font=default&bgColor=0b1026&quoteColor=e8eefc&authorColor=e11d2e&borderColor=1f6feb" alt="Random dev quote"/>
+<img src="./assets/quotes.svg" width="100%" alt="Rotating developer quotes"/>
 
 <br/><br/>
 
