@@ -5,10 +5,18 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=E11D2E&center=true&vCenter=true&width=680&lines=With+great+code+comes+great+responsibility+%F0%9F%95%B8%EF%B8%8F;Building+Odoo+modules+that+just+work;Shipping+React%2C+Next.js+%26+Angular+apps;.NET+APIs+by+day%2C+AI+agents+by+night;Teaching+AI+agents+new+tricks+with+MCP" alt="Typing intro"/></a>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=FatimaAbdali353&color=e11d2e&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
-  <a href="https://github.com/FatimaAbdali353?tab=followers"><img src="https://img.shields.io/github/followers/FatimaAbdali353?style=for-the-badge&color=1f6feb&labelColor=0b1026&label=FOLLOWERS" alt="Followers"/></a>
   <a href="https://www.linkedin.com/in/fatimahasan1"><img src="https://img.shields.io/badge/LinkedIn-Connect-1f6feb?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1026" alt="LinkedIn"/></a>
+  <a href="https://github.com/FatimaAbdali353/Portfolio"><img src="https://img.shields.io/badge/Portfolio-View-e11d2e?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0b1026" alt="Portfolio"/></a>
+  <img src="https://komarev.com/ghpvc/?username=FatimaAbdali353&color=e11d2e&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
+
+<b>
+<a href="#-about-me">🕷️ About</a> &nbsp;·&nbsp;
+<a href="#-featured-projects">🌆 Projects</a> &nbsp;·&nbsp;
+<a href="#-utility-belt">🧰 Tech stack</a> &nbsp;·&nbsp;
+<a href="#-spider-stats">📊 Stats</a> &nbsp;·&nbsp;
+<a href="#-lets-connect">🕸️ Connect</a>
+</b>
 
 </div>
 
@@ -16,62 +24,79 @@
 
 ## 🕷️ About me
 
-<div align="center">
-<img src="./assets/terminal.svg" width="90%" alt="Animated terminal introducing Fatima"/>
-</div>
+<table>
+<tr>
+<td width="55%" valign="top">
 
 ```ts
 const fatima = {
   role:       "Full-Stack Developer",
-  superpower: ["Odoo / ERP workflows", "React & Angular apps", ".NET & Node APIs", "AI agents via MCP"],
+  superpower: ["Odoo / ERP", "React & Angular",
+               ".NET & Node APIs", "AI agents via MCP"],
   languages:  ["English", "العربية"],
-  currently:  "Building a bilingual portfolio + an AI-native mini PaaS",
-  motto:      "Ship it, test it, then swing to the next one.",
+  currently:  "Building a bilingual portfolio",
+  motto:      "Ship it, test it, swing to the next one.",
 };
 ```
 
-<details>
-<summary><b>🕸️ Tap to trigger my spider-sense (fun facts)</b></summary>
-<br/>
+</td>
+<td width="45%" valign="top">
 
-- 🧩 I've built Odoo modules for purchase requests, multi-step approvals, budgets, expenses and HR leave
-- 🎮 I helped make **KeyFix**, a puzzle-platformer where you play a tiny repair robot inside a broken keyboard
-- 🎟️ I worked on **Yalla Event**, an iOS app for discovering and booking events with Firebase
-- 🎓 I worked on **SmartHire Academia**, a recruiting platform built with Angular 20, .NET 9 and Azure OpenAI
-- 💻 I worked on **TechRental**, an equipment rental system with ASP.NET Core MVC and Windows Forms
-- 🌍 I build sites that work in both **English and Arabic** (right-to-left included)
+**🕸️ Quick facts**
 
-</details>
+- 🧩 Builds Odoo apps for purchasing, approvals, HR and budgets
+- ⚛️ Ships full-stack web apps end to end
+- 🤖 Connects apps to AI assistants with MCP
+- 🌍 Builds sites in English **and** Arabic (RTL)
 
-<details>
-<summary><b>🎯 What I'm swinging toward next</b></summary>
-<br/>
+**🎯 Swinging toward next**
 
-- Launching my bilingual portfolio
-- Deeper AI agent work with MCP and Azure OpenAI
-- Cloud deployments with Docker and Azure
+- Launching my portfolio site
+- More AI agents with MCP & Azure OpenAI
 
-</details>
+</td>
+</tr>
+</table>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🧰 My utility belt
+## 🌆 Featured projects
 
 <div align="center">
 
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=ts,js,python,cs,swift,php,html,css&theme=dark" alt="Languages"/>
+<a href="https://github.com/FatimaAbdali353/Portfolio"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=FatimaAbdali353&repo=Portfolio&hide_border=true&bg_color=0b1026&title_color=e11d2e&icon_color=1f6feb&text_color=e8eefc&description_lines_count=3" alt="Portfolio"/></a>
+<a href="https://github.com/FatimaAbdali353/odoo-custom-modules"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=FatimaAbdali353&repo=odoo-custom-modules&hide_border=true&bg_color=0b1026&title_color=e11d2e&icon_color=1f6feb&text_color=e8eefc&description_lines_count=3" alt="odoo-custom-modules"/></a>
+<a href="https://github.com/FatimaAbdali353/KeyFix"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=FatimaAbdali353&repo=KeyFix&hide_border=true&bg_color=0b1026&title_color=e11d2e&icon_color=1f6feb&text_color=e8eefc&description_lines_count=3" alt="KeyFix"/></a>
+<a href="https://github.com/FatimaAbdali353/YellaEvent"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=FatimaAbdali353&repo=YellaEvent&hide_border=true&bg_color=0b1026&title_color=e11d2e&icon_color=1f6feb&text_color=e8eefc&description_lines_count=3" alt="YellaEvent"/></a>
+<img width="49%" src="./assets/card-smarthire.svg" alt="SmartHireAcademia, private team project"/>
+<img width="49%" src="./assets/card-techrental.svg" alt="TechRental, private team project"/>
 
-**Front-end**<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,angular,vite,tailwind,materialui&theme=dark" alt="Front-end"/>
+</div>
 
-**Back-end & data**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,postgres,mysql,redis,supabase,firebase&theme=dark" alt="Back-end and data"/>
+| Project | What it is | Built with |
+|---|---|---|
+| 🌐 **[Portfolio](https://github.com/FatimaAbdali353/Portfolio)** | Bilingual (EN/AR) portfolio, admin dashboard, REST API and AI assistant (MCP) server | TypeScript · React · Hono · Supabase |
+| 🧩 **[odoo-custom-modules](https://github.com/FatimaAbdali353/odoo-custom-modules)** | Odoo apps for purchase requests, approvals, finance review, HR leave and budgets | Python · Odoo · XML |
+| 🎮 **[KeyFix](https://github.com/FatimaAbdali353/KeyFix)** | Puzzle-platformer: a tiny repair robot fixes a broken keyboard | C# · Unity |
+| 🎟️ **[YellaEvent](https://github.com/FatimaAbdali353/YellaEvent)** | iOS app for discovering, booking and organizing events | Swift · Firebase |
+| 🎓 **SmartHireAcademia** 🔒 | Recruiting platform for academic institutions | Angular · .NET 9 · Azure OpenAI |
+| 💻 **TechRental** 🔒 | Equipment rental system, web and desktop | ASP.NET Core MVC · WinForms |
 
-**Cloud, tools & games**<br/>
-<img src="https://skillicons.dev/icons?i=docker,azure,vercel,git,github,vscode,vitest,postman,figma,unity&theme=dark" alt="Cloud and tools"/>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
+## 🧰 Utility belt
+
+<table>
+<tr><td align="center" width="25%"><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=ts,js,python,cs,swift,php,html,css&theme=dark" alt="Languages"/></td></tr>
+<tr><td align="center"><b>Front-end</b></td><td><img src="https://skillicons.dev/icons?i=react,nextjs,angular,vite,tailwind,materialui&theme=dark" alt="Front-end"/></td></tr>
+<tr><td align="center"><b>Back-end & data</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,postgres,mysql,redis,supabase,firebase&theme=dark" alt="Back-end and data"/></td></tr>
+<tr><td align="center"><b>Cloud & tools</b></td><td><img src="https://skillicons.dev/icons?i=docker,azure,vercel,git,github,vscode,vitest,postman,figma,unity&theme=dark" alt="Cloud and tools"/></td></tr>
+</table>
+
+<details>
+<summary><b>🕸️ Show more frameworks & libraries</b></summary>
 <br/>
+<div align="center">
 
 <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white"/>
 <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
@@ -91,10 +116,12 @@ const fatima = {
 <img src="https://img.shields.io/badge/Turborepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=white"/>
 <img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white"/>
 
-<br/><br/>
+</div>
+</details>
 
-<img src="./assets/skills.svg" width="90%" alt="Spider-sense skill meters"/>
-
+<div align="center">
+<br/>
+<img src="./assets/skills.svg" width="85%" alt="Spider-sense skill meters"/>
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
@@ -103,20 +130,18 @@ const fatima = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=FatimaAbdali353&show_icons=true&hide_border=true&bg_color=0b1026&title_color=e11d2e&icon_color=1f6feb&text_color=e8eefc&ring_color=e11d2e&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FatimaAbdali353&layout=compact&hide_border=true&bg_color=0b1026&title_color=e11d2e&text_color=e8eefc&langs_count=8" alt="Top languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=FatimaAbdali353&show_icons=true&hide_border=true&bg_color=0b1026&title_color=e11d2e&icon_color=1f6feb&text_color=e8eefc&ring_color=e11d2e&include_all_commits=true&count_private=true" alt="GitHub stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FatimaAbdali353&layout=compact&hide_border=true&bg_color=0b1026&title_color=e11d2e&text_color=e8eefc&langs_count=8" alt="Top languages"/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=FatimaAbdali353&hide_border=true&background=0b1026&ring=e11d2e&fire=e11d2e&currStreakLabel=1f6feb&sideLabels=e8eefc&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=1f6feb" alt="Contribution streak"/>
+<br/><br/>
 
-<details open>
-<summary><b>🕷️ Watch the spider eat my contributions</b></summary>
-<br/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FatimaAbdali353/FatimaAbdali353/output/spider-snake.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FatimaAbdali353/FatimaAbdali353/output/spider-snake-light.svg"/>
   <img width="100%" src="https://raw.githubusercontent.com/FatimaAbdali353/FatimaAbdali353/output/spider-snake.svg" alt="Snake animation eating the contribution graph"/>
 </picture>
-</details>
+
+</div>
 
 <details>
 <summary><b>📅 Show my contribution chart</b></summary>
@@ -124,22 +149,15 @@ const fatima = {
 <img width="100%" src="https://ghchart.rshah.org/e11d2e/FatimaAbdali353" alt="Contribution chart"/>
 </details>
 
-</div>
-
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 💬 Daily dev wisdom
+## 🕸️ Let's connect
 
 <div align="center">
+
 <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=dark&animation=grow_out_in&layout=churchill&font=default&bgColor=0b1026&quoteColor=e8eefc&authorColor=e11d2e&borderColor=1f6feb" alt="Random dev quote"/>
-<br/><sub>A new quote appears each time the page loads.</sub>
-</div>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-<div align="center">
-
-### 🕸️ Let's build something together
+<br/><br/>
 
 <a href="https://www.linkedin.com/in/fatimahasan1"><img src="https://img.shields.io/badge/LinkedIn-Connect-1f6feb?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1026" alt="LinkedIn"/></a>
 <a href="https://github.com/FatimaAbdali353/Portfolio"><img src="https://img.shields.io/badge/Portfolio-View-e11d2e?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0b1026" alt="Portfolio"/></a>
