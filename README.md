@@ -109,21 +109,12 @@ const fatima = {
 </div>
 </details>
 
-<div align="center">
-<br/>
-<img src="./assets/skills.svg" width="85%" alt="Spider-sense skill meters"/>
-</div>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 📊 Spider-stats
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=FatimaAbdali353&show_icons=true&hide_border=true&bg_color=0b1026&title_color=e11d2e&icon_color=1f6feb&text_color=e8eefc&ring_color=e11d2e&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FatimaAbdali353&layout=compact&hide_border=true&bg_color=0b1026&title_color=e11d2e&text_color=e8eefc&langs_count=8" alt="Top languages"/>
-
-<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FatimaAbdali353/FatimaAbdali353/output/spider-snake.svg"/>
