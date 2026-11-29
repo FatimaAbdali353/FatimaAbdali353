@@ -24,39 +24,15 @@
 
 ## 🕷️ About me
 
-<table>
-<tr>
-<td width="55%" valign="top">
-
 ```ts
 const fatima = {
   role:       "Full-Stack Developer",
-  superpower: ["Odoo / ERP", "React & Angular",
-               ".NET & Node APIs", "AI agents via MCP"],
+  superpower: ["Odoo / ERP", "React & Angular", ".NET & Node APIs", "AI agents via MCP"],
   languages:  ["English", "العربية"],
   currently:  "Building a bilingual portfolio",
   motto:      "Ship it, test it, swing to the next one.",
 };
 ```
-
-</td>
-<td width="45%" valign="top">
-
-**🕸️ Quick facts**
-
-- 🧩 Builds Odoo apps for purchasing, approvals, HR and budgets
-- ⚛️ Ships full-stack web apps end to end
-- 🤖 Connects apps to AI assistants with MCP
-- 🌍 Builds sites in English **and** Arabic (RTL)
-
-**🎯 Swinging toward next**
-
-- Launching my portfolio site
-- More AI agents with MCP & Azure OpenAI
-
-</td>
-</tr>
-</table>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
@@ -79,12 +55,33 @@ const fatima = {
 
 ## 🧰 Utility belt
 
-<table>
-<tr><td align="center" width="25%"><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=ts,js,python,cs,swift,php,html,css&theme=dark" alt="Languages"/></td></tr>
-<tr><td align="center"><b>Front-end</b></td><td><img src="https://skillicons.dev/icons?i=react,nextjs,angular,vite,tailwind,materialui&theme=dark" alt="Front-end"/></td></tr>
-<tr><td align="center"><b>Back-end & data</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,postgres,mysql,redis,supabase,firebase&theme=dark" alt="Back-end and data"/></td></tr>
-<tr><td align="center"><b>Cloud & tools</b></td><td><img src="https://skillicons.dev/icons?i=docker,azure,vercel,git,github,vscode,vitest,postman,figma,unity&theme=dark" alt="Cloud and tools"/></td></tr>
+<div align="center">
+
+<h3 align="center">Languages</h3>
+<table align="center">
+<tr><td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript"/><br/><sub><b>TypeScript</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript"/><br/><sub><b>JavaScript</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python"/><br/><sub><b>Python</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=cs" width="48" height="48" alt="C#"/><br/><sub><b>C#</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=swift" width="48" height="48" alt="Swift"/><br/><sub><b>Swift</b></sub></td></tr>
+<tr><td align="center" width="96"><img src="https://skillicons.dev/icons?i=php" width="48" height="48" alt="PHP"/><br/><sub><b>PHP</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML"/><br/><sub><b>HTML</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS"/><br/><sub><b>CSS</b></sub></td></tr>
 </table>
+
+<h3 align="center">Front-end</h3>
+<table align="center">
+<tr><td align="center" width="96"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React"/><br/><sub><b>React</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js"/><br/><sub><b>Next.js</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=angular" width="48" height="48" alt="Angular"/><br/><sub><b>Angular</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=vite" width="48" height="48" alt="Vite"/><br/><sub><b>Vite</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind"/><br/><sub><b>Tailwind</b></sub></td></tr>
+<tr><td align="center" width="96"><img src="https://skillicons.dev/icons?i=materialui" width="48" height="48" alt="MUI"/><br/><sub><b>MUI</b></sub></td></tr>
+</table>
+
+<h3 align="center">Back-end & data</h3>
+<table align="center">
+<tr><td align="center" width="96"><img src="./assets/odoo.svg" width="48" height="48" alt="Odoo"/><br/><sub><b>Odoo</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js"/><br/><sub><b>Node.js</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express"/><br/><sub><b>Express</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=dotnet" width="48" height="48" alt=".NET"/><br/><sub><b>.NET</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL"/><br/><sub><b>PostgreSQL</b></sub></td></tr>
+<tr><td align="center" width="96"><img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL"/><br/><sub><b>MySQL</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="Redis"/><br/><sub><b>Redis</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" alt="Supabase"/><br/><sub><b>Supabase</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=firebase" width="48" height="48" alt="Firebase"/><br/><sub><b>Firebase</b></sub></td></tr>
+</table>
+
+<h3 align="center">Cloud & tools</h3>
+<table align="center">
+<tr><td align="center" width="96"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker"/><br/><sub><b>Docker</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=azure" width="48" height="48" alt="Azure"/><br/><sub><b>Azure</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel"/><br/><sub><b>Vercel</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git"/><br/><sub><b>Git</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub"/><br/><sub><b>GitHub</b></sub></td></tr>
+<tr><td align="center" width="96"><img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code"/><br/><sub><b>VS Code</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=vitest" width="48" height="48" alt="Vitest"/><br/><sub><b>Vitest</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman"/><br/><sub><b>Postman</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma"/><br/><sub><b>Figma</b></sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=unity" width="48" height="48" alt="Unity"/><br/><sub><b>Unity</b></sub></td></tr>
+</table>
+
+</div>
 
 <details>
 <summary><b>🕸️ Show more frameworks & libraries</b></summary>
