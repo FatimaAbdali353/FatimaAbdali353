@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40">
+<style>.c{animation:mv 7s linear infinite}@keyframes mv{from{transform:translateX(0)}to{transform:translateX(1140px)}}</style>
+<path d="M0,12 Q300,34 600,12 T1200,12" fill="none" stroke="#e11d2e" stroke-width="2" stroke-opacity=".8"/>
+<path d="M0,12 Q300,26 600,12 T1200,12" fill="none" stroke="#1f6feb" stroke-width="1.2" stroke-opacity=".7"/>
+<g class="c"><g transform="translate(30,20)">
+<g stroke="#8b949e" stroke-width="2" fill="none" stroke-linecap="round"><path d="M-5,-2 l-9,-6 M-5,2 l-10,2 M-4,5 l-8,7 M5,-2 l9,-6 M5,2 l10,2 M4,5 l8,7"/></g>
+<ellipse cx="0" cy="-5" rx="4.5" ry="4" fill="#e11d2e"/><ellipse cx="0" cy="4" rx="6.5" ry="8" fill="#e11d2e"/>
+<path d="M-3,-6 h2 M1,-6 h2" stroke="#fff" stroke-width="1.6"/></g></g>
+</svg>

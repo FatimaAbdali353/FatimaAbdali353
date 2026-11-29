@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Fatima Abdali, full-stack developer">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1026"/><stop offset=".55" stop-color="#14204d"/><stop offset="1" stop-color="#5a0f1c"/>
+  </linearGradient>
+  <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+    <circle cx="7" cy="7" r="1.6" fill="#ff3b4a" fill-opacity=".18"/>
+  </pattern>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#ff2a3d" stop-opacity=".55"/><stop offset="1" stop-color="#ff2a3d" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="clip"><rect width="1200" height="380" rx="18"/></clipPath>
+  <style>
+    .t{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-weight:900;letter-spacing:2px}
+    .s{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-weight:600}
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .bob{animation:bob 3.2s ease-in-out infinite}
+    @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(26px)}}
+    .glitch{animation:gl 4s steps(1) infinite}
+    @keyframes gl{0%,92%,100%{transform:translate(0,0)}94%{transform:translate(-4px,2px)}96%{transform:translate(4px,-2px)}}
+    .blink{animation:bl 1s steps(1) infinite}
+    @keyframes bl{50%{opacity:0}}
+    .pulse{animation:pu 2.4s ease-in-out infinite}
+    @keyframes pu{0%,100%{opacity:.35}50%{opacity:1}}
+  </style>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="380" fill="url(#bg)"/>
+  <rect width="1200" height="380" fill="url(#dots)"/>
+  <circle cx="1080" cy="230" r="220" fill="url(#glow)"/>
+  <path d="M0.0,0.0 L300.0,0.0 M0.0,0.0 L292.5,66.8 M0.0,0.0 L270.3,130.2 M0.0,0.0 L234.5,187.0 M0.0,0.0 L187.0,234.5 M0.0,0.0 L130.2,270.3 M0.0,0.0 L66.8,292.5 M0.0,0.0 L0.0,300.0 M42.9,0.0 Q36.6,4.1 41.8,9.5 Q34.8,12.2 38.6,18.6 Q31.2,19.6 33.5,26.7 Q26.1,26.1 26.7,33.5 Q19.6,31.2 18.6,38.6 Q12.2,34.8 9.5,41.8 Q4.1,36.6 0.0,42.9 M85.7,0.0 Q73.3,8.3 83.6,19.1 Q69.6,24.3 77.2,37.2 Q62.4,39.2 67.0,53.4 Q52.1,52.1 53.4,67.0 Q39.2,62.4 37.2,77.2 Q24.3,69.6 19.1,83.6 Q8.3,73.3 0.0,85.7 M128.6,0.0 Q109.9,12.4 125.3,28.6 Q104.4,36.5 115.8,55.8 Q93.6,58.8 100.5,80.2 Q78.2,78.2 80.2,100.5 Q58.8,93.6 55.8,115.8 Q36.5,104.4 28.6,125.3 Q12.4,109.9 0.0,128.6 M171.4,0.0 Q146.5,16.5 167.1,38.1 Q139.2,48.7 154.5,74.4 Q124.8,78.4 134.0,106.9 Q104.2,104.2 106.9,134.0 Q78.4,124.8 74.4,154.5 Q48.7,139.2 38.1,167.1 Q16.5,146.5 0.0,171.4 M214.3,0.0 Q183.1,20.6 208.9,47.7 Q173.9,60.9 193.1,93.0 Q156.0,98.0 167.5,133.6 Q130.3,130.3 133.6,167.5 Q98.0,156.0 93.0,193.1 Q60.9,173.9 47.7,208.9 Q20.6,183.1 0.0,214.3 M257.1,0.0 Q219.8,24.8 250.7,57.2 Q208.7,73.0 231.7,111.6 Q187.2,117.7 201.0,160.3 Q156.4,156.4 160.3,201.0 Q117.7,187.2 111.6,231.7 Q73.0,208.7 57.2,250.7 Q24.8,219.8 0.0,257.1 M300.0,0.0 Q256.4,28.9 292.5,66.8 Q243.5,85.2 270.3,130.2 Q218.5,137.3 234.5,187.0 Q182.4,182.4 187.0,234.5 Q137.3,218.5 130.2,270.3 Q85.2,243.5 66.8,292.5 Q28.9,256.4 0.0,300.0" fill="none" stroke="#e8eefc" stroke-width="1.4" stroke-opacity="0.22" stroke-linecap="round"/><path d="M1200.0,380.0 L940.0,380.0 M1200.0,380.0 L948.9,312.7 M1200.0,380.0 L974.8,250.0 M1200.0,380.0 L1016.2,196.2 M1200.0,380.0 L1070.0,154.8 M1200.0,380.0 L1132.7,128.9 M1200.0,380.0 L1200.0,120.0 M1156.7,380.0 Q1163.1,375.1 1158.1,368.8 Q1165.6,365.7 1162.5,358.3 Q1170.4,357.3 1169.4,349.4 Q1177.3,350.4 1178.3,342.5 Q1185.7,345.6 1188.8,338.1 Q1195.1,343.1 1200.0,336.7 M1113.3,380.0 Q1126.1,370.3 1116.3,357.6 Q1131.1,351.5 1124.9,336.7 Q1140.9,334.6 1138.7,318.7 Q1154.6,320.9 1156.7,304.9 Q1171.5,311.1 1177.6,296.3 Q1190.3,306.1 1200.0,293.3 M1070.0,380.0 Q1089.2,365.4 1074.4,346.4 Q1096.7,337.2 1087.4,315.0 Q1111.3,311.9 1108.1,288.1 Q1131.9,291.3 1135.0,267.4 Q1157.2,276.7 1166.4,254.4 Q1185.4,269.2 1200.0,250.0 M1026.7,380.0 Q1052.2,360.5 1032.6,335.1 Q1062.3,323.0 1049.9,293.3 Q1081.7,289.3 1077.4,257.4 Q1109.3,261.7 1113.3,229.9 Q1143.0,242.3 1155.1,212.6 Q1180.5,232.2 1200.0,206.7 M983.3,380.0 Q1015.3,355.7 990.7,323.9 Q1027.9,308.7 1012.4,271.7 Q1052.2,266.6 1046.8,226.8 Q1086.6,232.2 1091.7,192.4 Q1128.7,207.9 1143.9,170.7 Q1175.7,195.3 1200.0,163.3 M940.0,380.0 Q978.3,350.8 948.9,312.7 Q993.4,294.4 974.8,250.0 Q1022.6,243.9 1016.2,196.2 Q1063.9,202.6 1070.0,154.8 Q1114.4,173.4 1132.7,128.9 Q1170.8,158.3 1200.0,120.0" fill="none" stroke="#e8eefc" stroke-width="1.4" stroke-opacity="0.25" stroke-linecap="round"/>
+  <g stroke="#ffffff" stroke-opacity=".06" stroke-width="2">
+    <line x1="600" y1="380" x2="1200" y2="40"/><line x1="680" y1="380" x2="1200" y2="110"/><line x1="760" y1="380" x2="1200" y2="180"/>
+  </g>
+  <g class="bob">
+    <line x1="1080" y1="-40" x2="1080" y2="178" stroke="#e8eefc" stroke-opacity=".7" stroke-width="1.5"/>
+    <g transform="translate(1080,206)">
+      <g stroke="#0b1026" stroke-width="5" fill="none" stroke-linecap="round">
+        <path d="M-14,-8 Q-40,-34 -52,-12"/><path d="M-16,0 Q-46,-8 -60,14"/><path d="M-15,8 Q-40,22 -50,46"/><path d="M-12,14 Q-28,40 -30,62"/>
+        <path d="M14,-8 Q40,-34 52,-12"/><path d="M16,0 Q46,-8 60,14"/><path d="M15,8 Q40,22 50,46"/><path d="M12,14 Q28,40 30,62"/>
+      </g>
+      <ellipse cx="0" cy="-22" rx="13" ry="12" fill="#e11d2e"/>
+      <ellipse cx="0" cy="10" rx="20" ry="26" fill="#e11d2e"/>
+      <path d="M0,-12 L0,34 M-14,0 L14,0 M-12,18 L12,18" stroke="#0b1026" stroke-width="2.2"/>
+      <path d="M-9,-26 q4,-6 8,0 q-4,5 -8,0z M1,-26 q4,-6 8,0 q-4,5 -8,0z" fill="#ffffff"/>
+    </g>
+  </g>
+  <g transform="translate(70,0)">
+    <text x="0" y="118" class="m" font-size="20" fill="#7fa7ff">&lt;hello world /&gt; I'm</text>
+    <g class="glitch">
+      <text x="6" y="200" class="t" font-size="62" fill="#1f6feb">FATIMA ABDALI</text>
+      <text x="-3" y="196" class="t" font-size="62" fill="#e11d2e">FATIMA ABDALI</text>
+      <text x="0" y="198" class="t" font-size="62" fill="#ffffff">FATIMA ABDALI</text>
+    </g>
+    <text x="2" y="246" class="s" font-size="26" fill="#e8eefc">Full-Stack Developer · Odoo · AI &amp; MCP Builder</text>
+    <rect x="2" y="276" width="420" height="44" rx="22" fill="#e11d2e" fill-opacity=".16" stroke="#e11d2e" stroke-opacity=".7"/>
+    <circle cx="28" cy="298" r="6" fill="#ff3b4a" class="pulse"/>
+    <text x="46" y="305" class="m" font-size="18" fill="#ffd1d6">spider-sense: shipping code<tspan class="blink">_</tspan></text>
+  </g>
+</g>
+<rect x="1" y="1" width="1198" height="378" rx="18" fill="none" stroke="#e11d2e" stroke-opacity=".45" stroke-width="2"/>
+</svg>
