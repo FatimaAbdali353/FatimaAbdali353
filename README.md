@@ -102,7 +102,7 @@ An events app for finding and joining what's on around you.
 
 <img width="80%" src="https://streak-stats.demolab.com?user=FatimaAbdali353&hide_border=true&background=0b1026&ring=e11d2e&fire=e11d2e&currStreakLabel=1f6feb&sideLabels=e8eefc&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=1f6feb" alt="Contribution streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=FatimaAbdali353&bg_color=0b1026&color=e8eefc&line=e11d2e&point=1f6feb&area=true&area_color=e11d2e&hide_border=true&title_color=e11d2e" alt="Contribution graph"/>
+<img width="100%" src="https://ghchart.rshah.org/e11d2e/FatimaAbdali353" alt="Contribution graph"/>
 
 </div>
 
