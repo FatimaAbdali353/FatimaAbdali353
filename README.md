@@ -11,11 +11,11 @@
 </p>
 
 <b>
-<a href="#-about-me">🕷️ About</a> &nbsp;·&nbsp;
+<a href="#️-about-me">🕷️ About</a> &nbsp;·&nbsp;
 <a href="#-featured-projects">🌆 Projects</a> &nbsp;·&nbsp;
 <a href="#-utility-belt">🧰 Tech stack</a> &nbsp;·&nbsp;
 <a href="#-spider-stats">📊 Stats</a> &nbsp;·&nbsp;
-<a href="#-lets-connect">🕸️ Connect</a>
+<a href="#️-lets-connect">🕸️ Connect</a>
 </b>
 
 </div>
