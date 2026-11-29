@@ -64,14 +64,14 @@ const fatima = {
 
 <div align="center">
 
-<a href="https://github.com/FatimaAbdali353/Portfolio"><img width="49%" src="./assets/card-portfolio.svg" alt="Portfolio"/></a>
-<a href="https://github.com/FatimaAbdali353/odoo-custom-modules"><img width="49%" src="./assets/card-odoo.svg" alt="odoo-custom-modules"/></a>
-<a href="https://github.com/FatimaAbdali353/KeyFix"><img width="49%" src="./assets/card-keyfix.svg" alt="KeyFix"/></a>
-<a href="https://github.com/FatimaAbdali353/YellaEvent"><img width="49%" src="./assets/card-yellaevent.svg" alt="YellaEvent"/></a>
-<img width="49%" src="./assets/card-smarthire.svg" alt="SmartHireAcademia, private team project"/>
-<img width="49%" src="./assets/card-techrental.svg" alt="TechRental, private team project"/>
+<a href="https://github.com/FatimaAbdali353/Portfolio"><img width="49%" src="./assets/card-portfolio.svg" title="🕸️ Open Portfolio: bilingual site, admin dashboard, API and MCP server" alt="Portfolio"/></a>
+<a href="https://github.com/FatimaAbdali353/odoo-custom-modules"><img width="49%" src="./assets/card-odoo.svg" title="🕸️ Open odoo-custom-modules: purchasing, approvals, HR and budget apps" alt="odoo-custom-modules"/></a>
+<a href="https://github.com/FatimaAbdali353/KeyFix"><img width="49%" src="./assets/card-keyfix.svg" title="🎮 Open KeyFix: help a tiny robot fix a broken keyboard" alt="KeyFix"/></a>
+<a href="https://github.com/FatimaAbdali353/YellaEvent"><img width="49%" src="./assets/card-yellaevent.svg" title="🎟️ Open YellaEvent: find and book events on iOS" alt="YellaEvent"/></a>
+<img width="49%" src="./assets/card-smarthire.svg" title="🔒 Private team project: recruiting platform with Angular, .NET 9 and Azure OpenAI" alt="SmartHireAcademia, private team project"/>
+<img width="49%" src="./assets/card-techrental.svg" title="🔒 Private team project: rental system with ASP.NET Core MVC and WinForms" alt="TechRental, private team project"/>
 
-<sub>Click a card to open the repo. 🔒 Team projects are private.</sub>
+<sub>🕷️ Hover a card for details, click to open the repo. 🔒 Team projects are private.</sub>
 
 </div>
 
